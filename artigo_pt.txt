@@ -1,0 +1,9 @@
+Como usar Node.js com Docker
+
+Usar Node.js com Docker permite que você construa aplicações rápidas e escaláveis e as implante em contêineres seguros e leves.
+
+Essa combinação oferece benefícios significativos, como portabilidade – para que seu app rode da mesma forma em todos os lugares – e consistência entre ambientes de desenvolvimento e produção.
+
+A containerização do seu app também otimiza o uso de recursos e agiliza o processo de implantação.
+
+Role para baixo e vamos te guiar como configurar uma aplicação Node.js no Docker do zero. Você também aprenderá a containerizar um projeto existente, testar seu aplicativo containerizado e seguir as melhores práticas para uma configuração pronta para produção.
